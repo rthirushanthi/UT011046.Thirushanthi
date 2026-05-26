@@ -1,0 +1,14 @@
+Z:\bank application\after part 7\after part 7\bin\Debug\net8.0\after part 7.exe
+Z:\bank application\after part 7\after part 7\bin\Debug\net8.0\after part 7.deps.json
+Z:\bank application\after part 7\after part 7\bin\Debug\net8.0\after part 7.runtimeconfig.json
+Z:\bank application\after part 7\after part 7\bin\Debug\net8.0\after part 7.dll
+Z:\bank application\after part 7\after part 7\bin\Debug\net8.0\after part 7.pdb
+Z:\bank application\after part 7\after part 7\obj\Debug\net8.0\after part 7.GeneratedMSBuildEditorConfig.editorconfig
+Z:\bank application\after part 7\after part 7\obj\Debug\net8.0\after part 7.AssemblyInfoInputs.cache
+Z:\bank application\after part 7\after part 7\obj\Debug\net8.0\after part 7.AssemblyInfo.cs
+Z:\bank application\after part 7\after part 7\obj\Debug\net8.0\after part 7.csproj.CoreCompileInputs.cache
+Z:\bank application\after part 7\after part 7\obj\Debug\net8.0\after part 7.dll
+Z:\bank application\after part 7\after part 7\obj\Debug\net8.0\refint\after part 7.dll
+Z:\bank application\after part 7\after part 7\obj\Debug\net8.0\after part 7.pdb
+Z:\bank application\after part 7\after part 7\obj\Debug\net8.0\after part 7.genruntimeconfig.cache
+Z:\bank application\after part 7\after part 7\obj\Debug\net8.0\ref\after part 7.dll

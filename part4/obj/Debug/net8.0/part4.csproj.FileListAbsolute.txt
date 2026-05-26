@@ -1,0 +1,14 @@
+Z:\bank application\part4\obj\Debug\net8.0\part4.GeneratedMSBuildEditorConfig.editorconfig
+Z:\bank application\part4\obj\Debug\net8.0\part4.AssemblyInfoInputs.cache
+Z:\bank application\part4\obj\Debug\net8.0\part4.AssemblyInfo.cs
+Z:\bank application\part4\obj\Debug\net8.0\part4.csproj.CoreCompileInputs.cache
+Z:\bank application\part4\bin\Debug\net8.0\part4.exe
+Z:\bank application\part4\bin\Debug\net8.0\part4.deps.json
+Z:\bank application\part4\bin\Debug\net8.0\part4.runtimeconfig.json
+Z:\bank application\part4\bin\Debug\net8.0\part4.dll
+Z:\bank application\part4\bin\Debug\net8.0\part4.pdb
+Z:\bank application\part4\obj\Debug\net8.0\part4.dll
+Z:\bank application\part4\obj\Debug\net8.0\refint\part4.dll
+Z:\bank application\part4\obj\Debug\net8.0\part4.pdb
+Z:\bank application\part4\obj\Debug\net8.0\part4.genruntimeconfig.cache
+Z:\bank application\part4\obj\Debug\net8.0\ref\part4.dll

@@ -1,0 +1,14 @@
+Z:\bank application\Bank_App\Bank_Application\bin\Debug\net8.0\Bank_Application.exe
+Z:\bank application\Bank_App\Bank_Application\bin\Debug\net8.0\Bank_Application.deps.json
+Z:\bank application\Bank_App\Bank_Application\bin\Debug\net8.0\Bank_Application.runtimeconfig.json
+Z:\bank application\Bank_App\Bank_Application\bin\Debug\net8.0\Bank_Application.dll
+Z:\bank application\Bank_App\Bank_Application\bin\Debug\net8.0\Bank_Application.pdb
+Z:\bank application\Bank_App\Bank_Application\obj\Debug\net8.0\Bank_Application.GeneratedMSBuildEditorConfig.editorconfig
+Z:\bank application\Bank_App\Bank_Application\obj\Debug\net8.0\Bank_Application.AssemblyInfoInputs.cache
+Z:\bank application\Bank_App\Bank_Application\obj\Debug\net8.0\Bank_Application.AssemblyInfo.cs
+Z:\bank application\Bank_App\Bank_Application\obj\Debug\net8.0\Bank_Application.csproj.CoreCompileInputs.cache
+Z:\bank application\Bank_App\Bank_Application\obj\Debug\net8.0\Bank_Application.dll
+Z:\bank application\Bank_App\Bank_Application\obj\Debug\net8.0\refint\Bank_Application.dll
+Z:\bank application\Bank_App\Bank_Application\obj\Debug\net8.0\Bank_Application.pdb
+Z:\bank application\Bank_App\Bank_Application\obj\Debug\net8.0\Bank_Application.genruntimeconfig.cache
+Z:\bank application\Bank_App\Bank_Application\obj\Debug\net8.0\ref\Bank_Application.dll

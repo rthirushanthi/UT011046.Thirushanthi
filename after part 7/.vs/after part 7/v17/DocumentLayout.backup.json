@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "Z:\\bank application\\after part 7\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6C2067EC-0547-40AE-B377-4142BACEB7F3}|after part 7\\after part 7.csproj|z:\\bank application\\after part 7\\after part 7\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C2067EC-0547-40AE-B377-4142BACEB7F3}|after part 7\\after part 7.csproj|solutionrelative:after part 7\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C2067EC-0547-40AE-B377-4142BACEB7F3}|after part 7\\after part 7.csproj|z:\\bank application\\after part 7\\after part 7\\bankaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C2067EC-0547-40AE-B377-4142BACEB7F3}|after part 7\\after part 7.csproj|solutionrelative:after part 7\\bankaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BankAccount.cs",
+              "DocumentMoniker": "Z:\\bank application\\after part 7\\after part 7\\BankAccount.cs",
+              "RelativeDocumentMoniker": "after part 7\\BankAccount.cs",
+              "ToolTip": "Z:\\bank application\\after part 7\\after part 7\\BankAccount.cs",
+              "RelativeToolTip": "after part 7\\BankAccount.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAASwFYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T08:55:48.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "Z:\\bank application\\after part 7\\after part 7\\Program.cs",
+              "RelativeDocumentMoniker": "after part 7\\Program.cs",
+              "ToolTip": "Z:\\bank application\\after part 7\\after part 7\\Program.cs",
+              "RelativeToolTip": "after part 7\\Program.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAgwC8AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T08:21:44.633Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
